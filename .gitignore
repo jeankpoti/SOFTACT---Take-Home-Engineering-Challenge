@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+server/.env
+
+# Data files (user-generated)
+server/data/
+
+# Compiled output
+server/dist/
+
+
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
